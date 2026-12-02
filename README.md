@@ -1,36 +1,81 @@
-# Bridge Retail – Business Analytics System
+# BRIDGE RETAIL
+
+### Retail Business Analytics & Business Intelligence System
+
+Bridge Retail is an end-to-end retail analytics solution developed using Python, SQL, SQLite, Streamlit and Microsoft Power BI.
+
+The project transforms raw customer, product and sales data into structured information, performs data quality validation and business analysis, and presents actionable insights through interactive dashboards.
 
 ## Project Overview
 
-Bridge Retail is a retail business analytics system built with Python, SQL and Power BI.
+Bridge Retail demonstrates the complete analytics workflow, from raw data processing to business intelligence reporting.
 
-The project processes retail data from customers, products and sales records. It cleans, validates and integrates the data before storing it in an SQLite database for analysis.
+**Core Capabilities**
 
-The system generates business insights through SQL queries, data visualisations and interactive dashboards.
+- Data ingestion and validation
+- Data cleaning and preparation
+- Multi-source data integration
+- SQLite database management
+- SQL-based business analysis
+- Statistical analysis and visualisation
+- Interactive Streamlit dashboard
+- Microsoft Power BI reporting
+- Processed data exports
 
-## Key Features
+## Technology Stack
 
-- **Data Import:** Imports customer, product and sales data from CSV files.
-- **Data Validation:** Checks data quality and identifies invalid records.
-- **Data Cleaning:** Prepares datasets for accurate analysis.
-- **Data Integration:** Combines multiple datasets into one integrated sales dataset.
-- **Database Management:** Stores processed data in SQLite.
-- **SQL Analysis:** Analyses sales performance, customer spending and product revenue.
-- **Data Visualisation:** Generates charts using Matplotlib.
-- **Streamlit Dashboard:** Presents business insights through an interactive dashboard.
-- **Power BI Dashboard:** Provides visual analysis of retail performance.
-- **Data Export:** Exports integrated sales data for further analysis.
+| Category              | Technologies       |
+| --------------------- | ------------------ |
+| Programming           | Python             |
+| Data Analysis         | Pandas             |
+| Database              | SQLite, SQL        |
+| Visualisation         | Matplotlib         |
+| Interactive Dashboard | Streamlit          |
+| Business Intelligence | Microsoft Power BI |
+| Data Storage          | CSV                |
 
-## Technologies Used
+## Business Insights
 
-- Python
-- Pandas
-- SQLite
-- SQL
-- Matplotlib
-- Streamlit
-- Power BI
-- CSV
+The project analyses a fictional retail dataset containing:
+
+| Business Metric    |     Result |
+| ------------------ | ---------: |
+| Total Customers    |          5 |
+| Total Products     |          5 |
+| Sales Transactions |          8 |
+| Total Revenue      | R35,710.00 |
+
+### Power BI Business Intelligence Dashboard
+
+The Power BI report provides an overview of retail performance through KPI cards and visual analysis.
+
+**Dashboard Preview**
+
+\<p align="center">   \<img src="screenshots/powerbi/01_powerbi_dashboard.png" width="1000" alt="Bridge Retail Power BI Dashboard"> \</p>
+
+### Streamlit Application
+
+The Streamlit application provides an interactive interface for exploring the processed retail data and business insights.
+
+**Application Screenshots**
+
+\<p align="center">   \<img src="screenshots/streamlit/01_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 1"> \</p>
+
+\<p align="center">   \<img src="screenshots/streamlit/02_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 2"> \</p>
+
+\<p align="center">   \<img src="screenshots/streamlit/03_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 3"> \</p>
+
+\<p align="center">
+&#x20; \<img src="screenshots/streamlit/04_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 4">
+\</p>
+
+\<p align="center">
+&#x20; \<img src="screenshots/streamlit/05_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 5">
+\</p>
+
+\<p align="center">
+&#x20; \<img src="screenshots/streamlit/06_streamlit_dashboard.png" width="1000" alt="Streamlit Dashboard Screenshot 6">
+\</p>
 
 ## Project Structure
 
@@ -54,36 +99,23 @@ Bridge/
 │   ├── data_visualization.py
 │   └── data_export.py
 │
+├── screenshots/
+│   ├── powerbi/
+│   │   └── 01_powerbi_dashboard.png
+│   │
+│   └── streamlit/
+│       ├── 01_streamlit_dashboard.png
+│       ├── 02_streamlit_dashboard.png
+│       ├── 03_streamlit_dashboard.png
+│       ├── 04_streamlit_dashboard.png
+│       ├── 05_streamlit_dashboard.png
+│       └── 06_streamlit_dashboard.png
+│
 ├── main.py
 ├── app.py
 ├── Bridge_Retail_Dashboard.pbix
 └── README.md
 ```
-
-## Business Insights
-
-The project analyses a fictional retail dataset containing:
-
-- 5 customers
-- 5 products
-- 8 sales transactions
-- Total revenue of **R35,710.00**
-
-### Power BI Dashboard
-
-The Power BI dashboard includes:
-
-**KPI Cards**
-- Total Customers: 5
-- Total Sales Transactions: 8
-- Total Products: 5
-
-**Visualisations**
-- Revenue by Product
-- Revenue by Customer
-- Revenue by Category
-- Daily Revenue Trend
-- Revenue by City
 
 ## Running the Project
 
@@ -91,35 +123,34 @@ The Power BI dashboard includes:
 
 ```bash
 git clone https://github.com/Thando-Khoza/Bridge.git
-```
-
-### 2. Open the Project Folder
-
-```bash
 cd Bridge
 ```
 
-### 3. Install Dependencies
+### 2. Install Dependencies
 
 ```bash
 pip install pandas matplotlib streamlit
 ```
 
-### 4. Run the Main Program
+### 3. Run the Main Program
 
 ```bash
 python main.py
 ```
 
-### 5. Run the Streamlit Dashboard
+### 4. Launch the Streamlit Dashboard
 
 ```bash
 python -m streamlit run app.py
 ```
 
+### 5. Open the Power BI Report
+
+Open `Bridge_Retail_Dashboard.pbix` using Microsoft Power BI Desktop.
+
 ## Project Purpose
 
-Bridge Retail demonstrates practical skills in data processing, data cleaning, database management, SQL analysis, business intelligence and data visualisation.
+Bridge Retail demonstrates practical capabilities in data engineering, data analysis, database management, SQL, business intelligence and interactive data visualisation.
 
 It represents an end-to-end approach to transforming raw retail data into meaningful business insights.
 
